@@ -1,6 +1,6 @@
 # Titre du jeu
 
-Phrase choc : Action et explosions constantes
+Phrase choc : Action et gameplay intense
 
 - Type de projet : Jeu vidéo
 - Auteur : Étienne Ayotte
@@ -9,55 +9,55 @@ Phrase choc : Action et explosions constantes
 
 ### Le public cible
 
-Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : ...
+Tous les amateurs de jeux vidéos de plus de 13 ans
 
-Ce qui est important pour ce public : ...
+Ce qui est important pour ce public : Qu'il y ait de l'action dans le jeu, que les graphiques soient colorés et vifs et que les contrôles soient simples à apprendre
 
 ### La concurrence
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
-|---|---|---|---|
-| ... | ... | ... | ... |
-| ... | ... | ... | ... |
+| Les tortues ninja | L'action que le jeu possède | Le gameplay peut être répétitif | Chaque niveau se joue différemment |
+| Super mario world | Le style utilisé | La durée du jeu est trop courte | Le rejouabilité va être possible avec le mode en ligne |
+| Donkey Kong country | Le jeu a une cadence rapide | Les contrôles peuvent être difficile à apprendre | Moins de boutons utilisés |
 
 ## 2. Le concept
 
-- Catégorie et genre : ...
-- Plateforme(s) : ...
-- Le concept en une phrase (un personnage, un objectif, un obstacle) : ...
-- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : ...
+- Catégorie et genre : Beatemup, combat, shootemup
+- Plateforme(s) : Ordinateur
+- Le concept en une phrase (un personnage, un objectif, un obstacle) : Power ranger comique qui travaille à un restaurant et dans ses temps libres sauve le monde par plusieurs différentes méthodes, dont le combat et avec la voiture de sa mère qui est équipée d'un lance rouleaux de papier de toilette
+- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : La partie peut durer de 2-5 minutes dépendament du talent du joueur. Plusieurs niveaux de difficulté et mode de combat en ligne contre d'autre joueurs
 
 ### Les éléments importants appliqués au projet
 
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
-- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : ...
-- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : ...
+- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Le personnage est drôle et en même temps, le jeu est assez difficile pour donner le goût au joueur de s'acharner
+- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Le gameplay change très souvent d'un niveau à l'autre, il n'y a jamais deux niveau pareils
 - **Les mécaniques** :
-    - Objectif, condition de victoire, condition de défaite : ...
-    - Mécanique cœur : ...
-    - Mécanique secondaire : ...
+    - Objectif, condition de victoire, condition de défaite : L'objectif est de rammenenr la paix dans la ville contre les gens qui font du trouble, et la condition de défaite est lorsque on perd toutes nos vies et qu'il reste des méchants encore en vie
+    - Mécanique cœur : Se battre et combattre les méchants en leurs lançant du papier de toilette
+    - Mécanique secondaire : Flipper des burgers pour obtenir plus de points d'expérience
 - **La boucle et les phases de jeu** :
-    - Boucle (action → rétroaction → récompense) : ...
-    - Phase 1 : ... (transition : ...)
-    - Phase 2 : ... (transition : ...)
-- **L'agentivité** (quels choix significatifs a le joueur ?) : ...
-- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
+    - Boucle (action → rétroaction → récompense) : Combats -> Points bonis apparaissent dans l'écran -> Joueur débloque plus d'attaques à faire à l'aide de combos
+    - Phase 1 : Entre les tableux le personnage retourne au restaurant pour faire des hamburgers, et plus le joueur monte de niveau, plus le hamburgers sont complexes à produire (transition : Plus de viande, bacon, fromage et autres garnitures)
+    - Phase 2 : Personnage quitte la scène de combat et sort de l'édifice pour battre les nouveaux méchants dans les ruelles (transition : il rentre dans la voiture de sa mère)
+- **L'agentivité** (quels choix significatifs a le joueur ?) : Le joueur peut retourner au restaurant après chauqe niveaux complétés pour obtenir plus de points d'expérience et avoir plus de force et de mouvements possibles, ou il peut passer au prochain tableau sans les nouvelles habiletés qu'il pourrait débloquer
+- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : Le personnage souhaite sauver le monde avec ses propres habiletés en combattant les méchants qui troublent la paix dans la ville
 
 ### En quoi le concept répond aux attentes du public
 
-...
+C'est un jeu amusant qui vise un public élargit, qui a beaucoup d'action et qui développe la dextérité
 
 ## 3. La direction artistique (moodboard)
 
 Insérez l'image ici
 
-- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : ...
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : Pixel avec un style cartoon
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Couleurs vives et comme dans une bande dessinée
+    - Quel est le lien avec le projet? : C'est un jeu vidéo avec beaucoup de scènes différentes et avec beaucoup d'action
+- Typographies (au moins 2 graisses, pour le titre et l'interface) : Titre en caractère gras et normal, comic font
+    - Quel est le lien avec le projet? : Comme le personnage est drôle et s'apparente à une bande dessiné, le caractère comic sont appropriés
+- Ambiance sonore et musique : Musique 8-bit
 
 ## 4. La maquette
 
@@ -73,41 +73,40 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Création d'un protoype du jeu
+- Tâche : Trouver le style visuel correspondant pour le jeu
+- Tâche : Choisir le moteur du jeu
+- Intervenants : Dessinateur, programmeur et testeurs de jeu
+- Livrable de fin de phase : Un mois après le début du projet
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Conception des niveaux et des personnages
+- Tâche : Programmation des mécaniques de comabats
+- Tâche : Ajouts de détails visuels
+- Intervenants : Dessinateur, programmeur et designer graphique
+- Livrable de fin de phase : 2 ans
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Mises à jours pour équilibrer le gameplay (vitesse à laquelle le personnage avance et vitesse des objets lancés)
+- Tâche : Corriger les bogues
+- Tâche : Faire tester le jeu par la communauté interessé par le projet
+- Intervenants : Le programmeur, Joueurs
+- Livrable de fin de phase : 3 mois après la production
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : Publicités pour inciter les gens à acheter le jeu
+- Tâche : Publicités sur internet
+- Tâche : Influenceurs pour promouvoir le jeu
+- Intervenants : Agence de publicités et influenceurs
+- Livrable (ou mesure de succès) : 2 semaines
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
-
+- Risque 1 : Bogues non-corrigés laissés dans le jeu qui peut décevoir les utilisateurs (solution : S'assurer dans l'étape post-production de corriger tous les bogues trouvés par la communautée avant de sortir le jeu)
+- Risque 2 : Pas réussir à rejoindre le public cible avec les publicités (solution : S'assurer que la publicité et les influenceurs rejoingent vraiment le public cible, donc il faut choisir les bons intervenants)
 ## 6. Le plan de financement
 
 | Palier | Récompense |
