@@ -55,15 +55,15 @@ C'est un jeu amusant qui vise un public élargit, qui a beaucoup d'action et qui
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : Pixel avec un style cartoon
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Couleurs vives et comme dans une bande dessinée
     - Quel est le lien avec le projet? : C'est un jeu vidéo avec beaucoup de scènes différentes et avec beaucoup d'action
-- Typographies (au moins 2 graisses, pour le titre et l'interface) : Titre en caractère gras et normal, comic font
-    - Quel est le lien avec le projet? : Comme le personnage est drôle et s'apparente à une bande dessiné, le caractère comic sont appropriés
+- Typographies (au moins 2 graisses, pour le titre et l'interface) : Titre en caractère gras et normal, Californian FB
+    - Quel est le lien avec le projet? : Comme le personnage est drôle et s'apparente à une bande dessiné. Le personnage se tient aussi dans une grande ville et la typographie y fait ressentir.
 - Ambiance sonore et musique : Musique 8-bit
 
 ## 4. La maquette
 
 - Croquis de l'interface (écran principal, HUD, menu) :
 
-Insérez l'image ici
+<img src="Interface.png" alt="Interface">
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
