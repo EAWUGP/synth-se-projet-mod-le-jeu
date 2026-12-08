@@ -50,7 +50,7 @@ C'est un jeu amusant qui vise un public élargit, qui a beaucoup d'action et qui
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+<img src="moodboard.png" alt="Moodboard">
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : Pixel avec un style cartoon
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Couleurs vives et comme dans une bande dessinée
