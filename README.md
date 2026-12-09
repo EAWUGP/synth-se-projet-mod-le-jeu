@@ -1,4 +1,4 @@
-# Titre du jeu
+# Le Héro Du Fast Food
 
 Phrase choc : Action et gameplay intense
 
@@ -57,7 +57,7 @@ C'est un jeu amusant qui vise un public élargit, qui a beaucoup d'action et qui
     - Quel est le lien avec le projet? : C'est un jeu vidéo avec beaucoup de scènes différentes et avec beaucoup d'action
 - Typographies (au moins 2 graisses, pour le titre et l'interface) : Titre en caractère gras et normal, Californian FB
     - Quel est le lien avec le projet? : Comme le personnage est drôle et s'apparente à une bande dessiné. Le personnage se tient aussi dans une grande ville et la typographie y fait ressentir.
-- Ambiance sonore et musique : Musique 8-bit
+- Ambiance sonore et musique : Rock punk
 
 ## 4. La maquette
 
@@ -111,20 +111,19 @@ Insérez l'image ici
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | Travailler au restaurant donne des points d'expérience pour être capable de battre les ennemis plus puissants |
+| 2 | Nouveau types de gameplay montrés au joueur |
+| 3 | Nouveaux combos dévérouillés |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Influenceurs et affiches près des CEGEPS. Entente avec certains restaurants rapides. Car les jeunes s'y tiennent beaucoup
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : C'est un jeu qui est à la fois drôle et divertissant, alors que la plupart des jeux d'action sont plutôt sérieux et cinématiques
+- Ce qui le distingue de la concurrence : Il est fait avec un petit studio de développement de jeux et va être vendus moins chers que les titres triple A
+- Pourquoi il pourrait attirer des contributeurs : Le principe que le personnage principal travaille dans un restaurant rapide pourrait interesser certains restaurants à s'associer au jeux pour avoir plus de ventes
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
-- « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- « Titre de l'image », par Étienne Ayotte
+- « Titre du son », par Bad Religion, [Source](lien), [Licence](lien)
