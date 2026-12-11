@@ -124,6 +124,3 @@ Insérez l'image ici
 - Pourquoi il pourrait attirer des contributeurs : Le principe que le personnage principal travaille dans un restaurant rapide pourrait interesser certains restaurants à s'associer au jeux pour avoir plus de ventes
 
 ## 8. Sources et crédits
-
-- « Titre de l'image », par Étienne Ayotte
-- « Titre du son », par Bad Religion, [Source](lien), [Licence](lien)
