@@ -124,3 +124,4 @@ Insérez l'image ici
 - Pourquoi il pourrait attirer des contributeurs : Le principe que le personnage principal travaille dans un restaurant rapide pourrait interesser certains restaurants à s'associer au jeux pour avoir plus de ventes
 
 ## 8. Sources et crédits
+https://eawugp.github.io/synth-se-projet-mod-le-jeu/
