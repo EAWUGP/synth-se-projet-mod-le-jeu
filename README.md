@@ -111,9 +111,9 @@ Insérez l'image ici
 
 | Palier | Récompense |
 |---|---|
-| 1 | Travailler au restaurant donne des points d'expérience pour être capable de battre les ennemis plus puissants |
-| 2 | Nouveau types de gameplay montrés au joueur |
-| 3 | Nouveaux combos dévérouillés |
+| 1 | Accès au jeu pour les playtests/durant la béta |
+| 2 | Arts et preuves de développement à chaque semaines |
+| 3 | Accès au jeu 2 semaines avant la sortie |
 
 - Promotion de la campagne (1 stratégie) : Influenceurs et affiches près des CEGEPS. Entente avec certains restaurants rapides. Car les jeunes s'y tiennent beaucoup
 
