@@ -31,8 +31,8 @@ Ce qui est important pour ce public : Qu'il y ait de l'action dans le jeu, que l
 
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
-- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Le personnage est drôle et en même temps, le jeu est assez difficile pour donner le goût au joueur de s'acharner
-- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Le gameplay change très souvent d'un niveau à l'autre, il n'y a jamais deux niveau pareils
+- **Le fun**: Le personnage est drôle et en même temps, le jeu est assez difficile pour donner le goût au joueur de s'acharner
+- **Le flow**: Le gameplay change très souvent d'un niveau à l'autre, il n'y a jamais deux niveau pareils
 - **Les mécaniques** :
     - Objectif, condition de victoire, condition de défaite : L'objectif est de rammenenr la paix dans la ville contre les gens qui font du trouble, et la condition de défaite est lorsque on perd toutes nos vies et qu'il reste des méchants encore en vie
     - Mécanique cœur : Se battre et combattre les méchants en leurs lançant du papier de toilette
