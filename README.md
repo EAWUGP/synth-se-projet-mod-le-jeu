@@ -67,7 +67,7 @@ C'est un jeu amusant qui vise un public élargit, qui a beaucoup d'action et qui
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-Insérez l'image ici
+<img src="diagramme.png" alt="diagramme">
 
 ## 5. Le plan de développement
 
